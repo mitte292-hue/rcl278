@@ -21308,7 +21308,7 @@ function RoClothes(Player)
 
 	GUIObject.MainFrame.Name = "MainFrame"
 	GUIObject.MainFrame.Text = ""
-	GUIObject.MainFrame.Modal = true
+	GUIObject.MainFrame.Modal = false
 	GUIObject.MainFrame.Parent = GUIObject.Screen
 	GUIObject.MainFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 	GUIObject.MainFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
